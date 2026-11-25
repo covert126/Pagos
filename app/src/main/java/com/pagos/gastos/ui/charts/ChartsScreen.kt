@@ -57,6 +57,7 @@ import com.patrykandpatrick.vico.compose.cartesian.data.CartesianValueFormatter
 import com.patrykandpatrick.vico.compose.cartesian.data.columnModel
 import com.patrykandpatrick.vico.compose.cartesian.layer.rememberColumnCartesianLayer
 import com.patrykandpatrick.vico.compose.cartesian.rememberCartesianChart
+import com.patrykandpatrick.vico.compose.common.data.ExtraStore
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.time.format.DateTimeFormatter
 import javax.inject.Inject
@@ -193,24 +194,32 @@ private fun SummaryCard(stats: SpendingStats) {
 private fun SpendingColumnChart(stats: SpendingStats) {
     val producer = remember { CartesianChartModelProducer() }
     LaunchedEffect(stats.buckets) {
-        // Chart values in whole pesos (display only; storage stays in cents).
-        producer.runTransaction { columnModel { series(stats.buckets.map { it.totalCents / 100.0 }) } }
-    }
-    val labels =
-        stats.buckets.map {
-            when (stats.period) {
-                StatsPeriod.DAY, StatsPeriod.WEEK -> it.start.format(dayLabel)
-                StatsPeriod.MONTH -> it.start.format(monthLabel)
+        val labels =
+            stats.buckets.map {
+                when (stats.period) {
+                    StatsPeriod.DAY, StatsPeriod.WEEK -> it.start.format(dayLabel)
+                    StatsPeriod.MONTH -> it.start.format(monthLabel)
+                }
             }
+        producer.runTransaction {
+            // Chart values in whole pesos (display only; storage stays in cents).
+            columnModel { series(stats.buckets.map { it.totalCents / 100.0 }) }
+            // Labels travel with the data so they never get out of sync when the period changes
+            // (Vico throws if a formatter returns a blank label).
+            extras { it[BottomLabelsKey] = labels }
         }
+    }
     val bottomFormatter =
-        remember(labels) {
+        remember {
             object : CartesianValueFormatter {
                 override fun format(
                     context: CartesianMeasuringContext,
                     value: Double,
                     verticalAxisPosition: Axis.Position.Vertical?
-                ): CharSequence = labels.getOrNull(value.toInt()).orEmpty()
+                ): CharSequence = context.model.extraStore
+                    .getOrNull(BottomLabelsKey)
+                    ?.getOrNull(value.toInt())
+                    ?.takeIf { it.isNotBlank() } ?: MISSING_LABEL
             }
         }
     val startFormatter =
@@ -234,6 +243,9 @@ private fun SpendingColumnChart(stats: SpendingStats) {
         modifier = Modifier.fillMaxWidth().height(220.dp)
     )
 }
+
+private val BottomLabelsKey = ExtraStore.Key<List<String>>()
+private const val MISSING_LABEL = "–"
 
 private fun compactPesos(value: Double): String = when {
     value >= 1_000_000 -> "$${"%.1f".format(LocaleCo, value / 1_000_000)} M"

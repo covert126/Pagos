@@ -76,18 +76,19 @@ class StatsAndBudgetTest {
     }
 
     @Test
-    fun `deduplicator - same amount and package within 2 minutes`() {
+    fun `deduplicator - same amount and currency within 2 minutes from any app`() {
         val base = LocalDateTime.of(2026, 11, 22, 10, 0)
         val existing = listOf(expense(2_500_000, base))
         val t = { m: Long -> base.plusSeconds(m).atZone(zone).toInstant() }
-        assertTrue(Deduplicator.isDuplicate(2_500_000, "com.bank", ExpenseSource.NOTIFICATION, t(90), existing))
-        assertFalse(Deduplicator.isDuplicate(2_500_000, "com.bank", ExpenseSource.NOTIFICATION, t(180), existing))
-        assertFalse(Deduplicator.isDuplicate(2_400_000, "com.bank", ExpenseSource.NOTIFICATION, t(10), existing))
-        assertFalse(Deduplicator.isDuplicate(2_500_000, "com.other", ExpenseSource.NOTIFICATION, t(10), existing))
-        // Same purchase arriving as a shared SMS
-        assertTrue(Deduplicator.isDuplicate(2_500_000, null, ExpenseSource.SMS, t(30), existing))
+        assertTrue(Deduplicator.isDuplicate(2_500_000, "COP", t(90), existing))
+        // Outside the window, different amount or different currency: new purchase
+        assertFalse(Deduplicator.isDuplicate(2_500_000, "COP", t(180), existing))
+        assertFalse(Deduplicator.isDuplicate(2_400_000, "COP", t(10), existing))
+        assertFalse(Deduplicator.isDuplicate(2_500_000, "USD", t(10), existing))
+        // A notification arriving slightly *before* the stored one is also caught
+        assertTrue(Deduplicator.isDuplicate(2_500_000, "COP", t(-30), existing))
         // Manual expenses never count as duplicates
         val manual = listOf(expense(2_500_000, base, pkg = null, source = ExpenseSource.MANUAL))
-        assertFalse(Deduplicator.isDuplicate(2_500_000, "com.bank", ExpenseSource.NOTIFICATION, t(10), manual))
+        assertFalse(Deduplicator.isDuplicate(2_500_000, "COP", t(10), manual))
     }
 }
