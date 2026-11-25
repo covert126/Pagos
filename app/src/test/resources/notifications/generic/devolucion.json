@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Devolución", "text": "Te hicimos una devolución de $40.000 de la compra en TIENDA EJEMPLO", "expected": { "isPurchase": false } }

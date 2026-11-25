@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Pago exitoso", "text": "Pago de tarjeta de crédito por $1.200.000 aprobado", "expected": { "isPurchase": false } }

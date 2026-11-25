@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Banco Ejemplo", "text": "Transacción exitosa: moviste $200.000 entre tus cuentas", "expected": { "isPurchase": false } }
