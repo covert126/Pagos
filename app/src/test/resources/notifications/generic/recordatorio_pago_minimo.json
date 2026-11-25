@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Recuerda", "text": "Tu pago mínimo es $150.000. Fecha límite: 05/12", "expected": { "isPurchase": false } }

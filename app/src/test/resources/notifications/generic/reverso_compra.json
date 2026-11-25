@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Banco Ejemplo", "text": "Reverso de compra por $25.000 en EXITO con tu tarjeta ****0000", "expected": { "isPurchase": false } }

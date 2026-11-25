@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Banco Ejemplo", "text": "Compra con tarjeta de crédito ****0000 por $80.000 en RESTAURANTE EJEMPLO", "expected": { "isPurchase": true, "amountCents": 8000000, "merchant": "RESTAURANTE EJEMPLO" } }

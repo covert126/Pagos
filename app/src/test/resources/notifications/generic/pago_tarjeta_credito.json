@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Banco Ejemplo", "text": "Realizaste un pago a tu tarjeta de credito ****0000 por $500.000", "expected": { "isPurchase": false } }
