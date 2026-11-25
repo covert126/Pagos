@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Pago con QR", "text": "Pagaste $15.000 a PANADERIA DEMO", "expected": { "isPurchase": true, "amountCents": 1500000, "merchant": "PANADERIA DEMO" } }

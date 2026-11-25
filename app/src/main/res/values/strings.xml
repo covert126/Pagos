@@ -1,0 +1,199 @@
+<resources>
+    <!-- General -->
+    <string name="app_name">Mis Gastos</string>
+    <string name="accept">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="discard">Descartar</string>
+    <string name="back">Atrás</string>
+    <string name="next">Siguiente</string>
+    <string name="start">Empezar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="name">Nombre</string>
+    <string name="open_settings">Abrir ajustes</string>
+    <string name="version">Versión %1$s</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_expenses">Gastos</string>
+    <string name="nav_charts">Gráficas</string>
+    <string name="nav_savings">Ahorro</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Default categories -->
+    <string name="category_food">Alimentación</string>
+    <string name="category_transport">Transporte</string>
+    <string name="category_services">Servicios</string>
+    <string name="category_leisure">Ocio</string>
+    <string name="category_health">Salud</string>
+    <string name="category_education">Educación</string>
+    <string name="category_home">Hogar</string>
+    <string name="category_other">Otros</string>
+
+    <!-- Home -->
+    <string name="add_expense">Registrar gasto</string>
+    <string name="home_month_spent">Gastado este mes</string>
+    <string name="home_vs_last_month_up">%1$d %% más que el mes pasado</string>
+    <string name="home_vs_last_month_down">%1$d %% menos que el mes pasado</string>
+    <string name="home_to_confirm">Por confirmar</string>
+    <string name="home_pending">Pendientes de categorizar (%1$d)</string>
+    <string name="home_no_pending">No tienes gastos pendientes 🎉</string>
+    <string name="home_top_categories">Este mes por categoría</string>
+    <string name="home_capture_off_title">La captura automática está apagada</string>
+    <string name="home_capture_off_text">Activa el acceso a notificaciones para registrar tus compras automáticamente.</string>
+    <string name="home_no_apps_text">Elige las apps de tu banco o billetera que la app debe escuchar.</string>
+    <string name="enable_permission">Activar permiso</string>
+    <string name="choose_apps">Elegir apps</string>
+
+    <!-- Expenses -->
+    <string name="search_hint">Buscar por comercio, nota o monto</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_pending">Pendientes</string>
+    <string name="filter_categorized">Categorizados</string>
+    <string name="filter_discarded">Descartados</string>
+    <string name="expenses_empty">No hay gastos para mostrar</string>
+    <string name="no_merchant">Sin comercio</string>
+    <string name="status_pending_category">Sin categoría</string>
+    <string name="status_pending_confirmation">Por confirmar</string>
+    <string name="status_discarded">Descartado</string>
+    <string name="new_expense">Nuevo gasto</string>
+    <string name="edit_expense">Editar gasto</string>
+    <string name="amount">Monto</string>
+    <string name="amount_invalid">Escribe un monto válido</string>
+    <string name="category">Categoría</string>
+    <string name="merchant">Comercio (opcional)</string>
+    <string name="date">Fecha</string>
+    <string name="note">Nota (opcional)</string>
+    <string name="not_a_purchase">No fue una compra</string>
+    <string name="delete_expense_title">¿Eliminar gasto?</string>
+    <string name="delete_expense_text">Esta acción no se puede deshacer.</string>
+    <string name="uncategorized">Sin categoría</string>
+
+    <!-- Categories -->
+    <string name="categories">Categorías</string>
+    <string name="categories_summary">Crea, edita o desactiva categorías</string>
+    <string name="new_category">Nueva categoría</string>
+    <string name="edit_category">Editar categoría</string>
+    <string name="category_fixed">Fijo</string>
+    <string name="category_variable">Variable</string>
+
+    <!-- Budgets -->
+    <string name="budgets">Presupuestos</string>
+    <string name="budgets_summary">Límite mensual por categoría con alertas</string>
+    <string name="budgets_hint" formatted="false">Toca una categoría para definir su límite de este mes. Te avisaremos al 80 % y al 100 %.</string>
+    <string name="budget_none">Sin presupuesto</string>
+    <string name="budget_for">Presupuesto de %1$s</string>
+    <string name="budget_limit">Límite mensual</string>
+
+    <!-- Charts -->
+    <string name="period_day">Día</string>
+    <string name="period_week">Semana</string>
+    <string name="period_month">Mes</string>
+    <string name="charts_evolution">Evolución del gasto</string>
+    <string name="charts_distribution">Distribución por categoría</string>
+    <string name="charts_no_data">Aún no hay gastos en este periodo</string>
+    <string name="charts_today">Hoy</string>
+    <string name="charts_yesterday">Ayer</string>
+    <string name="charts_this_week">Esta semana</string>
+    <string name="charts_last_week">Semana pasada</string>
+    <string name="charts_this_month">Este mes</string>
+    <string name="charts_last_month">Mes pasado</string>
+    <string name="charts_other_currency">%1$d gastos en otras monedas no se incluyen en los totales.</string>
+
+    <!-- Savings -->
+    <string name="savings_empty">Crea tu primera meta de ahorro</string>
+    <string name="new_goal">Nueva meta</string>
+    <string name="edit_goal">Editar meta</string>
+    <string name="goal_name">Nombre de la meta</string>
+    <string name="goal_target">Monto objetivo</string>
+    <string name="goal_start">Fecha de inicio</string>
+    <string name="goal_deadline">Fecha límite</string>
+    <string name="goal_frequency">Frecuencia de aporte</string>
+    <string name="goal_saved">Ahorrado</string>
+    <string name="goal_per_day">Aporte diario</string>
+    <string name="goal_per_week">Aporte semanal</string>
+    <string name="goal_per_month">Aporte mensual</string>
+    <string name="goal_periods_left">Aportes restantes</string>
+    <string name="goal_completed">¡Meta cumplida! 🎉</string>
+    <string name="goal_overdue">La fecha límite pasó. Te faltan %1$s.</string>
+    <string name="goal_invalid">Revisa el nombre, el monto y que la fecha límite sea posterior al inicio.</string>
+    <string name="frequency_daily">Diario</string>
+    <string name="frequency_weekly">Semanal</string>
+    <string name="frequency_monthly">Mensual</string>
+    <string name="add_contribution">Registrar aporte</string>
+    <string name="delete_goal_title">¿Eliminar meta?</string>
+    <string name="delete_goal_text">Se eliminarán también sus aportes.</string>
+    <string name="savings_reminder_line">Aporta %1$s a «%2$s»</string>
+
+    <!-- Settings -->
+    <string name="notification_access">Acceso a notificaciones</string>
+    <string name="notification_access_on">✅ Permiso activo</string>
+    <string name="notification_access_off">Desactivado: toca para activarlo o revocarlo</string>
+    <string name="listened_apps">Apps escuchadas</string>
+    <string name="listened_apps_summary">Bancos y billeteras de donde se leen compras</string>
+    <string name="listened_apps_hint">Solo se leen las notificaciones de las apps que actives aquí. Las demás se ignoran sin leer su contenido.</string>
+    <string name="apps_suggested">Sugeridas (bancos y billeteras)</string>
+    <string name="apps_none_suggested">No encontramos apps financieras. Búscala en la lista de abajo.</string>
+    <string name="apps_others">Otras apps</string>
+    <string name="battery">Optimización de batería</string>
+    <string name="battery_summary">Evita que el sistema detenga la captura</string>
+    <string name="battery_explanation">Algunos fabricantes (Samsung, Xiaomi, Motorola, Huawei) cierran apps en segundo plano. Si notas que no se registran tus compras, excluye esta app de la optimización de batería en los ajustes del sistema.</string>
+    <string name="security">Seguridad</string>
+    <string name="security_summary">PIN y huella para abrir la app</string>
+    <string name="privacy_policy">Política de tratamiento de datos</string>
+    <string name="privacy_summary">Cómo usamos tu información (Ley 1581 de 2012)</string>
+    <string name="wipe_data">Borrar todos los datos</string>
+    <string name="wipe_data_summary">Elimina gastos, metas, presupuestos y ajustes</string>
+    <string name="wipe_data_confirm">Se eliminará toda tu información de este dispositivo. Esta acción no se puede deshacer.</string>
+
+    <!-- Security / lock -->
+    <string name="set_pin">Crear PIN</string>
+    <string name="change_pin">Cambiar PIN</string>
+    <string name="remove_pin">Quitar PIN</string>
+    <string name="pin_summary">Pide un PIN de al menos 4 dígitos al abrir la app</string>
+    <string name="pin">PIN</string>
+    <string name="pin_new">Nuevo PIN</string>
+    <string name="pin_repeat">Repite el PIN</string>
+    <string name="pin_mismatch">Los PIN no coinciden</string>
+    <string name="pin_wrong">PIN incorrecto</string>
+    <string name="use_biometric">Usar huella o rostro</string>
+    <string name="biometric_unavailable">No disponible en este dispositivo</string>
+    <string name="unlock_title">Desbloquea Mis Gastos</string>
+    <string name="unlock">Desbloquear</string>
+    <string name="use_pin">Usar PIN</string>
+
+    <!-- Notifications -->
+    <string name="notification_listener_label">Captura de compras de Mis Gastos</string>
+    <string name="channel_capture">Categorizar compras</string>
+    <string name="channel_capture_desc">Te pregunta la categoría de cada compra detectada</string>
+    <string name="channel_alerts">Alertas de presupuesto y ahorro</string>
+    <string name="notif_categorize_title">Gasto de %1$s</string>
+    <string name="notif_categorize_title_merchant">%1$s en %2$s</string>
+    <string name="notif_categorize_text">¿En qué categoría? Toca para ver más opciones</string>
+    <string name="notif_confirm_title">¿Fue una compra de %1$s?</string>
+    <string name="notif_confirm_text">Detectamos un posible pago</string>
+    <string name="notif_budget_title">Presupuesto</string>
+    <string name="notif_budget_warning">Llevas el 80 %% del presupuesto de %1$s: %2$s de %3$s.</string>
+    <string name="notif_budget_exceeded">Superaste el presupuesto de %1$s: %2$s de %3$s.</string>
+    <string name="notif_savings_title">Recordatorio de ahorro</string>
+
+    <!-- Widget -->
+    <string name="widget_label">Registro rápido</string>
+    <string name="widget_description">Registra un gasto con un toque</string>
+    <string name="widget_add">Gasto</string>
+
+    <!-- Onboarding -->
+    <string name="onb_welcome_title">Tus gastos, sin esfuerzo</string>
+    <string name="onb_welcome_text">Cada vez que pagas con tarjeta (física, desde el celular o en línea), tu banco te envía una notificación. Mis Gastos la lee, registra el monto y te pregunta la categoría con un toque.\n\nTambién puedes registrar gastos en efectivo, crear metas de ahorro y ver gráficas de tu gasto.</string>
+    <string name="onb_privacy_title">Tu información es tuya</string>
+    <string name="onb_privacy_text">• Todo se procesa en tu celular, sin internet.\n• La base de datos está cifrada.\n• Solo guardamos monto, moneda, comercio y fecha. Nunca el texto completo de la notificación, números de tarjeta ni claves.\n• Puedes borrar todos tus datos cuando quieras desde Ajustes.</string>
+    <string name="onb_consent">He leído y acepto la política de tratamiento de datos personales (Ley 1581 de 2012).</string>
+    <string name="onb_permission_title">Permiso para leer notificaciones</string>
+    <string name="onb_permission_text">Para detectar tus compras necesitamos el acceso a notificaciones de Android.\n\n• Solo leemos las notificaciones de las apps de banco o billetera que tú elijas en el siguiente paso.\n• Las demás (mensajes, redes sociales, etc.) se ignoran sin leer su contenido.\n• Ignoramos códigos OTP, claves y transferencias recibidas.\n• Puedes revocar el permiso en cualquier momento.\n\nAl tocar el botón se abrirán los ajustes del sistema: busca «Mis Gastos» y actívalo.</string>
+    <string name="onb_apps_title">¿Qué apps escuchamos?</string>
+    <string name="onb_limits_title">Antes de empezar</string>
+    <string name="onb_limits_text">• Si tu banco no envía notificación push de compra (o las tienes apagadas), no hay captura automática: registra esos gastos manualmente con el botón «Registrar gasto» o el widget.\n• Al finalizar te pediremos permiso para mostrarte notificaciones: así podrás categorizar cada compra en segundos.</string>
+    <string name="privacy_policy_text">POLÍTICA DE TRATAMIENTO DE DATOS PERSONALES (borrador)\n\nResponsable: TODO(pregunta-abierta) nombre, NIT y datos de contacto del responsable.\n\nDatos tratados: monto, moneda, comercio y fecha de tus compras; categorías, presupuestos y metas de ahorro que tú creas; la lista de apps que eliges escuchar.\n\nFinalidad: registrar y clasificar tus gastos y mostrarte resúmenes, gráficas y alertas.\n\nAlmacenamiento: los datos se guardan únicamente en tu dispositivo, en una base de datos cifrada. No se envían a servidores ni a terceros. No usamos analítica que envíe montos o comercios.\n\nDerechos (Ley 1581 de 2012): puedes conocer, actualizar, rectificar y suprimir tus datos en cualquier momento desde la app (editar gastos o «Borrar todos los datos») y revocar el permiso de acceso a notificaciones desde los ajustes de Android.\n\nTODO: revisión legal antes de publicar.</string>
+</resources>

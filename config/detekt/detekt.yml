@@ -1,0 +1,38 @@
+# Overrides on top of detekt's default config (buildUponDefaultConfig = true).
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9_]*'
+  # UI files hold the Screen composables plus their ViewModel by convention.
+  MatchingDeclarationName:
+    active: false
+
+complexity:
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+  LongParameterList:
+    ignoreAnnotated: ['Composable']
+  CyclomaticComplexMethod:
+    ignoreAnnotated: ['Composable']
+  ComplexCondition:
+    allowedConditions: 4
+  TooManyFunctions:
+    allowedFunctionsPerFile: 15
+    allowedFunctionsPerClass: 15
+
+style:
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    ignoreAnnotated: ['Composable', 'Preview']
+    ignoreNumbers: ['-1', '0', '1', '2', '10', '100', '1000', '1_000', '1_000_000']
+  ReturnCount:
+    max: 4
+    excludeGuardClauses: true
+  UnusedPrivateFunction:
+    ignoreAnnotated: ['Preview']
+  DestructuringDeclarationWithTooManyEntries:
+    maxDestructuringEntries: 4
+  MaxLineLength:
+    maxLineLength: 140

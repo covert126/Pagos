@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Codigo de seguridad", "text": "Tu clave dinamica para la compra por $25.000 es 000000. No la compartas.", "expected": { "isPurchase": false } }

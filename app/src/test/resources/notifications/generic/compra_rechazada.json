@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Banco Ejemplo", "text": "Tu compra por $25.000 en EXITO fue rechazada por fondos insuficientes", "expected": { "isPurchase": false } }

@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Billetera", "text": "Te enviaron $20.000. Ya estan en tu saldo", "expected": { "isPurchase": false } }

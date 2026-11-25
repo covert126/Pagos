@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Banco Ejemplo", "text": "Abono de nomina por $2.500.000 en tu cuenta de ahorros", "expected": { "isPurchase": false } }

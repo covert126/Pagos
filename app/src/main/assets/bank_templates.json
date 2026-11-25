@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "_todo": "TODO(pregunta-abierta): agregar plantillas reales de Bancolombia, Davivienda, BBVA, Banco de Bogota, Nequi, Daviplata y Google Wallet a partir de notificaciones reales anonimizadas. No inventar paquetes ni formatos. Grupos con nombre: amount (obligatorio), merchant y currency (opcionales).",
+  "templates": [
+    {
+      "bank": "Ejemplo",
+      "packages": ["com.ejemplo.banco"],
+      "purchaseRegex": "(?i)compra por \\$?(?<amount>[\\d.,]+) en (?<merchant>.+?) (?:el|con)",
+      "excludeRegex": "(?i)rechazad|codigo"
+    }
+  ]
+}

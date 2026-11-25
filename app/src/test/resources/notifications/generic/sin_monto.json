@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Banco Ejemplo", "text": "Tu pago de la tarjeta de credito esta proximo a vencer", "expected": { "isPurchase": false } }

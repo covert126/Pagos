@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Compra", "text": "Compraste $25,000.00 en TIENDA DEMO. T.Cred *0000", "expected": { "isPurchase": true, "amountCents": 2500000, "merchant": "TIENDA DEMO" } }

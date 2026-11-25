@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Alerta de compra", "text": "Realizaste una compra por $ 125.990,50 en ALMACEN EJEMPLO SAS el 21/11/2026 a las 14:32", "expected": { "isPurchase": true, "amountCents": 12599050, "merchant": "ALMACEN EJEMPLO SAS" } }

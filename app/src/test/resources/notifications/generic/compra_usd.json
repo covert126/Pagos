@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Compra internacional", "text": "Compra aprobada por USD 12.50 en STREAMING DEMO con tarjeta ****0000", "expected": { "isPurchase": true, "amountCents": 1250, "currency": "USD", "merchant": "STREAMING DEMO" } }

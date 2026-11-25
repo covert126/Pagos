@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Pago exitoso", "text": "Pagaste 48.000 COP. Comercio: RESTAURANTE PRUEBA. Fecha 22/11/2026 12:10", "expected": { "isPurchase": true, "amountCents": 4800000, "merchant": "RESTAURANTE PRUEBA" } }

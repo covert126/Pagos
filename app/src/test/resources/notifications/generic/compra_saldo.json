@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Banco Ejemplo", "text": "Saldo disponible $1.200.000. Compra por $80.000 en FARMACIA DEMO", "expected": { "isPurchase": true, "amountCents": 8000000, "merchant": "FARMACIA DEMO" } }

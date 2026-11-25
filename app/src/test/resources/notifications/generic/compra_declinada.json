@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Transaccion declinada", "text": "Transaccion declinada por $300.000 en TIENDA DEMO", "expected": { "isPurchase": false } }

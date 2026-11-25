@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Oferta especial", "text": "Paga con tu tarjeta y obten 20% de descuento en compras mayores a $100.000", "expected": { "isPurchase": false } }

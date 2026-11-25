@@ -1,0 +1,1 @@
+{ "package": "com.android.shell", "title": "Recibiste plata", "text": "Recibiste $100.000 de NOMBRE APELLIDO en tu cuenta", "expected": { "isPurchase": false } }

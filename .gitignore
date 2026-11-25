@@ -1,0 +1,34 @@
+# --- Generado por Gradle / Kotlin (se recrea al compilar) ---
+.gradle/
+build/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# --- Configuración local de cada máquina ---
+local.properties
+
+# --- Android Studio / IntelliJ (preferencias personales) ---
+*.iml
+.idea/
+!.idea/codeStyles/
+
+# --- Binarios generados ---
+*.apk
+*.aab
+
+# --- SECRETOS: nunca subir ---
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env
+*.pem
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Notas locales para Claude Code ---
+/CLAUDE.md
