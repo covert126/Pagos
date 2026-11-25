@@ -81,6 +81,33 @@ class CaptureUseCasesTest {
     }
 
     @Test
+    fun `wallet and bank notifying the same purchase is stored once`() = runTest {
+        coEvery { feedback.get(any()) } returns null
+        val fromWallet =
+            Expense(
+                id = 5,
+                amountCents = 2_500_000,
+                merchant = null,
+                occurredAt = now.minusSeconds(5),
+                source = ExpenseSource.NOTIFICATION,
+                sourcePackage = "com.wallet",
+                status = ExpenseStatus.PENDING_CATEGORY
+            )
+        coEvery { expenses.findBetween(any(), any()) } returns listOf(fromWallet)
+        val updated = slot<Expense>()
+        coEvery { expenses.update(capture(updated)) } returns Unit
+
+        // Second notification comes from another package (the bank) and names the merchant
+        val outcome = process(input("Compra aprobada por \$25.000 en EXITO con tu tarjeta ****0000"))
+
+        assertEquals(CaptureOutcome.Duplicate, outcome)
+        coVerify(exactly = 0) { expenses.insert(any()) }
+        // The stored expense keeps its id and gains the merchant it lacked
+        assertEquals(5, updated.captured.id)
+        assertEquals("EXITO", updated.captured.merchant)
+    }
+
+    @Test
     fun `confirming records learning feedback`() = runTest {
         val pending =
             Expense(

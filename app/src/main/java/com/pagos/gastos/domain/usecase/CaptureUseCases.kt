@@ -41,7 +41,11 @@ constructor(
         if (level == ConfidenceLevel.LOW) return CaptureOutcome.Ignored
 
         val recent = expenses.findBetween(input.postedAt.minus(Deduplicator.WINDOW), input.postedAt.plus(Deduplicator.WINDOW))
-        if (Deduplicator.isDuplicate(amount.amountCents, input.packageName, source, input.postedAt, recent)) {
+        val duplicate = Deduplicator.findDuplicate(amount.amountCents, amount.currency, input.postedAt, recent)
+        if (duplicate != null) {
+            // Wallet + bank notify the same purchase: keep the first one, but take the merchant if it lacked one.
+            val merchant = analysis.parsed.merchant
+            if (duplicate.merchant == null && merchant != null) expenses.update(duplicate.copy(merchant = merchant))
             return CaptureOutcome.Duplicate
         }
 
