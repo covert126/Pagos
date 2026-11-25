@@ -4,6 +4,7 @@ import android.app.Application
 import androidx.hilt.work.HiltWorkerFactory
 import androidx.work.Configuration
 import com.pagos.gastos.capture.CategorizePromptNotifier
+import com.pagos.gastos.capture.PaymentNotificationListener
 import com.pagos.gastos.domain.repository.CategoryRepository
 import com.pagos.gastos.ui.lock.AppLockManager
 import com.pagos.gastos.work.SavingsReminderWorker
@@ -34,6 +35,7 @@ class GastosApp :
     override fun onCreate() {
         super.onCreate()
         notifier.createChannels()
+        PaymentNotificationListener.ensureBound(this)
         appLock.start()
         appScope.launch { categories.ensureDefaults() }
         SavingsReminderWorker.schedule(this)
